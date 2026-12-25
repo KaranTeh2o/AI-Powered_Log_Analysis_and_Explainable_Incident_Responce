@@ -1,0 +1,16 @@
+Implementation/
+│
+├── Logs/
+│   ├── windows_security_events.json
+│   └── windows_security_events.csv
+│
+└── log_collector/
+    ├── main.py
+    ├── collectors/
+    │   └── windows_collector.py
+    ├── normalizers/
+    │   └── windows_normalizer.py
+    │
+    └── output/
+        ├── normalized_logs.json
+        └── normalized_logs.csv
